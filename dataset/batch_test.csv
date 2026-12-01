@@ -1,0 +1,6 @@
+contractor_experience_years,contractor_previous_projects,contractor_previous_delays,number_of_bidders,planned_duration_days,monsoon_overlap_ratio,contractor_historical_delay_rate,planned_start_year,planned_start_month,planned_start_quarter,state,department,project_type,procurement_method,contractor_class,terrain_type,site_accessibility,funding_status,land_acquisition_required,utility_shifting_required,environmental_clearance_required
+4.3,18,2,6.0,213,0.016,0.1111111111111111,2024.0,11.0,4.0,Odisha,Rural Development,Power Infrastructure,E-Procurement,Class D,Plain,Difficult,Fully Sanctioned,No,Yes,No
+4.7,21,7,8.0,187,0.014,0.3333333333333333,2018.0,10.0,4.0,Madhya Pradesh,Public Works Department,Water Supply,Open Tender,Class B,Plain,Easy,Released In Phases,No,No,Yes
+11.2,18,4,4.0,538,0.393,0.2222222222222222,2017.0,7.0,3.0,Maharashtra,Urban Development,Road Construction,Open Tender,Class D,Plain,Moderate,Pending Approval,No,No,Yes
+18.7,23,3,5.0,387,0.478,0.13043478260869565,2019.0,12.0,4.0,Tamil Nadu,Energy,Hospital,E-Procurement,Class A,Urban,Difficult,Fully Sanctioned,No,No,No
+4.5,23,3,9.0,205,0.413,0.13043478260869565,2020.0,8.0,3.0,Rajasthan,Health Infrastructure,Public Transport,Open Tender,Class D,Plain,Moderate,Fully Sanctioned,Yes,Yes,No
